@@ -209,11 +209,11 @@ Again the weights could not be downloaded, so this ResNet18 was trained from ran
 
 If you use this work, please cite it as:
 
-> [YOUR NAME]. (2026). *Deep Learning Exercises: From a Single Neuron to Medical Image Models*. [GitHub repository URL].
+> [IBEH PAULINE CHIOMA]. (2026). *Deep Learning Exercises: From a Single Neuron to Medical Image Models*. [[GitHub repository URL](https://github.com/paulineibehchioma-boop/DEEP-LEARNING-FROM-SCRATCH-AND-MEDICAL-APPLICATION/)].
 
 The code is released under the MIT licence, as in `LICENSE`. That licence covers my code only. The datasets keep their own terms.
 
-**Contact:** [YOUR NAME], [YOUR EMAIL]
+**Contact:** [IBEH PAULINE CHIOMA], [paulineibehchioma@gmail.com]
 
 ---
 
